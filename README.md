@@ -1,3 +1,5 @@
+# LocalChat：不用服务器、不用登录、不经过公网的安卓聊天及文件传输工具
+ 
 ## 进入 Releases 页面或点击链接下载
 https://github.com/simonzyx/localchat/releases
 
