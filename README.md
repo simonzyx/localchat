@@ -1,3 +1,6 @@
+## 进入 Release 页面或点击链接下载
+https://github.com/simonzyx/localchat/releases
+
 ## 功能特性
 
 **双通道，两种网络环境都能聊**
