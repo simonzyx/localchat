@@ -1,4 +1,4 @@
-## 进入 Release 页面或点击链接下载
+## 进入 Releases 页面或点击链接下载
 https://github.com/simonzyx/localchat/releases
 
 ## 功能特性
